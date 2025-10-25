@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="gallery.css" />
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <!-- Khung hiển thị lớn -->
+  <div id="image" aria-live="polite">
+    Hover over an image below to display here.
+  </div>
+
+  <!-- Ảnh thumbnail: giữ nguyên inline handler như đề bài -->
+  <img class="preview"
+       src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon.jpg"
+       alt="Styling with a Bandana"
+       onmouseover="upDate(this)" onmouseout="unDo()" />
+
+  <img class="preview"
+       src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon2.JPG"
+       alt="With My Boy"
+       onmouseover="upDate(this)" onmouseout="unDo()" />
+
+  <img class="preview"
+       src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/389177/bacon3.jpg"
+       alt="Young Puppy"
+       onmouseover="upDate(this)" onmouseout="unDo()" />
+</body>
+</html>

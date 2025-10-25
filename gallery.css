@@ -1,0 +1,34 @@
+/* Khung trang */
+body {
+  margin: 2%;
+  border: 1px solid #000;
+  background: #b3b3b3;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+/* Vùng hiển thị ảnh lớn + chữ */
+#image {
+  width: 575px;
+  height: 650px;
+  line-height: 650px;            /* canh giữa chữ theo chiều dọc khi chưa có ảnh */
+  margin: 0 auto 25px;
+  border: 5px solid #000;
+  background-color: #8e68ff;
+  background-image: url('');
+  background-repeat: no-repeat;
+  background-size: contain;      /* hiển thị vừa khít, không cắt ảnh */
+  background-position: center;
+  color: #fff;
+  text-align: center;
+  font-size: 150%;
+}
+
+/* Ảnh nhỏ (thumbnail) */
+.preview {
+  width: 10%;
+  margin-left: 17%;
+  border: 10px solid #000;
+  cursor: pointer;
+}
+
+img { width: 95%; display: block; }
